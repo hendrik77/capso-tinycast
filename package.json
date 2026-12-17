@@ -1,0 +1,306 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "capso",
+  "title": "Capso",
+  "description": "Take screenshots, record your screen, capture scrolling pages, recognize and translate text, and pin captures with Capso.",
+  "icon": "command-icon.png",
+  "author": "hendrik77",
+  "license": "MIT",
+  "categories": [
+    "Applications",
+    "Productivity"
+  ],
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "search-commands",
+      "title": "Search Capso Commands",
+      "subtitle": "Capso",
+      "description": "Browse and run every Capso action",
+      "mode": "view"
+    },
+    {
+      "name": "all-in-one",
+      "title": "All in One",
+      "subtitle": "Capso",
+      "description": "Open Capso's all-in-one capture mode",
+      "mode": "no-view",
+      "keywords": [
+        "capture",
+        "record"
+      ]
+    },
+    {
+      "name": "capture-area",
+      "title": "Capture Area",
+      "subtitle": "Capso",
+      "description": "Capture a selected area",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "selection"
+      ]
+    },
+    {
+      "name": "capture-fullscreen",
+      "title": "Capture Fullscreen",
+      "subtitle": "Capso",
+      "description": "Capture the whole screen",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot"
+      ]
+    },
+    {
+      "name": "capture-window",
+      "title": "Capture Window",
+      "subtitle": "Capso",
+      "description": "Capture a single window",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot"
+      ]
+    },
+    {
+      "name": "capture-previous-area",
+      "title": "Capture Previous Area",
+      "subtitle": "Capso",
+      "description": "Capture the previously selected area again",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "last"
+      ]
+    },
+    {
+      "name": "scrolling-capture",
+      "title": "Scrolling Capture",
+      "subtitle": "Capso",
+      "description": "Capture a scrolling page",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "long"
+      ]
+    },
+    {
+      "name": "self-timer",
+      "title": "Self Timer",
+      "subtitle": "Capso",
+      "description": "Capture after a countdown",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "delay"
+      ]
+    },
+    {
+      "name": "capture-area-to-clipboard",
+      "title": "Capture Area to Clipboard",
+      "subtitle": "Capso",
+      "description": "Capture an area straight to the clipboard",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "copy"
+      ]
+    },
+    {
+      "name": "capture-area-and-annotate",
+      "title": "Capture Area & Annotate",
+      "subtitle": "Capso",
+      "description": "Capture an area and open it in the annotator",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "edit"
+      ]
+    },
+    {
+      "name": "capture-area-and-pin",
+      "title": "Capture Area & Pin",
+      "subtitle": "Capso",
+      "description": "Capture an area and pin it to the screen",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "float"
+      ]
+    },
+    {
+      "name": "capture-area-and-share",
+      "title": "Capture & Share to Cloud",
+      "subtitle": "Capso",
+      "description": "Capture an area and upload it",
+      "mode": "no-view",
+      "keywords": [
+        "screenshot",
+        "upload",
+        "link"
+      ]
+    },
+    {
+      "name": "pin-from-clipboard",
+      "title": "Pin from Clipboard",
+      "subtitle": "Capso",
+      "description": "Pin the clipboard image to the screen",
+      "mode": "no-view",
+      "keywords": [
+        "float"
+      ]
+    },
+    {
+      "name": "edit-clipboard-image",
+      "title": "Edit Clipboard Image",
+      "subtitle": "Capso",
+      "description": "Open the clipboard image in the annotator",
+      "mode": "no-view",
+      "keywords": [
+        "annotate"
+      ]
+    },
+    {
+      "name": "open-image",
+      "title": "Open Image File",
+      "subtitle": "Capso",
+      "description": "Open an image file in Capso",
+      "mode": "no-view",
+      "keywords": [
+        "annotate"
+      ]
+    },
+    {
+      "name": "capture-text",
+      "title": "Capture Text (OCR)",
+      "subtitle": "Capso",
+      "description": "Recognize text in a selected area",
+      "mode": "no-view",
+      "keywords": [
+        "ocr",
+        "text recognition"
+      ]
+    },
+    {
+      "name": "capture-and-translate",
+      "title": "Capture & Translate",
+      "subtitle": "Capso",
+      "description": "Recognize and translate text in a selected area",
+      "mode": "no-view",
+      "keywords": [
+        "ocr",
+        "translation"
+      ]
+    },
+    {
+      "name": "translate-selected-text",
+      "title": "Translate Selected Text",
+      "subtitle": "Capso",
+      "description": "Translate the currently selected text",
+      "mode": "no-view",
+      "keywords": [
+        "translation"
+      ]
+    },
+    {
+      "name": "translate-typed-text",
+      "title": "Translate Typed Text",
+      "subtitle": "Capso",
+      "description": "Open the translator to type text",
+      "mode": "no-view",
+      "keywords": [
+        "translation"
+      ]
+    },
+    {
+      "name": "record-screen",
+      "title": "Record Area",
+      "subtitle": "Capso",
+      "description": "Record a selected area of the screen",
+      "mode": "no-view",
+      "keywords": [
+        "video",
+        "recording"
+      ]
+    },
+    {
+      "name": "record-fullscreen",
+      "title": "Record Full Screen",
+      "subtitle": "Capso",
+      "description": "Record the whole screen",
+      "mode": "no-view",
+      "keywords": [
+        "video",
+        "recording"
+      ]
+    },
+    {
+      "name": "open-history",
+      "title": "Open History",
+      "subtitle": "Capso",
+      "description": "Show the screenshot history",
+      "mode": "no-view",
+      "keywords": [
+        "recent"
+      ]
+    },
+    {
+      "name": "open-preferences",
+      "title": "Open Preferences",
+      "subtitle": "Capso",
+      "description": "Open Capso's settings",
+      "mode": "no-view",
+      "keywords": [
+        "settings"
+      ]
+    },
+    {
+      "name": "toggle-desktop-icons",
+      "title": "Toggle Desktop Icons",
+      "subtitle": "Capso",
+      "description": "Toggle desktop icon visibility",
+      "mode": "no-view",
+      "keywords": [
+        "desktop"
+      ]
+    },
+    {
+      "name": "hide-desktop-icons",
+      "title": "Hide Desktop Icons",
+      "subtitle": "Capso",
+      "description": "Hide desktop icons",
+      "mode": "no-view",
+      "keywords": [
+        "desktop"
+      ]
+    },
+    {
+      "name": "show-desktop-icons",
+      "title": "Show Desktop Icons",
+      "subtitle": "Capso",
+      "description": "Show desktop icons",
+      "mode": "no-view",
+      "keywords": [
+        "desktop"
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.104.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint",
+    "fix-lint": "ray lint --fix"
+  }
+}
