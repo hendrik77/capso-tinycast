@@ -1,4 +1,5 @@
 import { closeMainWindow, getApplications, open, showToast, Toast } from "@raycast/api";
+import { strings } from "./i18n";
 
 export const CAPSO_BUNDLE_ID = "com.awesomemacapps.capso";
 const DOWNLOAD_URL = "https://github.com/lzhgus/Capso/releases/latest";
@@ -20,12 +21,13 @@ export function capsoURL(path: string): string {
 /** Opens `capso://grab/<path>`. Closes the launcher first so it never ends up in the capture. */
 export async function runCapso(path: string): Promise<void> {
   if (!(await isCapsoInstalled())) {
+    const t = strings();
     await showToast({
       style: Toast.Style.Failure,
-      title: "Capso is not installed",
-      message: "Install Capso to use this command.",
+      title: t.notInstalledTitle,
+      message: t.notInstalledMessage,
       primaryAction: {
-        title: "Download Capso",
+        title: t.download,
         onAction: () => open(DOWNLOAD_URL),
       },
     });
